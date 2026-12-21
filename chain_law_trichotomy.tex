@@ -51,7 +51,10 @@ A transition probability on an orthocomplemented projective plane $L$ assigns to
 (T3). In \cite{He2} we showed that such a plane carries a transition probability if and only if it is isomorphic to a subplane of $\R P^2$, $\C P^2$, $\HH P^2$ or $\Oc P^2$ closed under joins, meets and orthocomplementation, and that the transition probability is then the standard one; the companion paper \cite{He1} treats anisotropic Hermitian spaces of dimension at least three. The chain law is the rule for two ideal measurements made one after the other \cite{Lu}, \cite[(7.10)]{GPR}; the sum rule reads the grade of a proposition and of its complement as adding to one. This paper asks what the chain law does without the sum rule.
 
 Without the sum rule one cannot expect a single class of planes. If $p$ is a transition probability, every power $p^\gamma$ with $\gamma>0$ satisfies T1 and T3. The support grade, equal to $1$ on every pair that is not orthogonal, satisfies the chain law and obeys the maximum in place of the sum. On the rational plane of a positive definite form, a twist by a $3$-adic absolute value gives a grade with strict certainty and the chain law that is not a power of a transition probability \cite[Example~4.9]{He1}. We keep only the zero rule and the chain law,
-\[\text{(Z)}\quad g(x,P)=0\iff x\le P^\perp,\qquad\text{(C)}\quad g(x,Q)=g(x,P)\,g(x_P,Q)\quad(Q\le P,\ x\not\le P^\perp),\]
+\begin{gather*}
+\text{(Z)}\quad g(x,P)=0\iff x\le P^\perp,\\
+\text{(C)}\quad g(x,Q)=g(x,P)\,g(x_P,Q)\quad(Q\le P,\ x\not\le P^\perp),
+\end{gather*}
 and call a map $g$ with these properties a grade. Neither symmetry nor strict certainty is assumed.
 
 The main result is that these three examples are typical of all grades, and that a single row of the grade decides between them. For a point $a$ on a line $l$, every point $y$ of $l$ has a unique point $y'$ of $l$ orthogonal to it, and we put
@@ -374,7 +377,7 @@ By \eqref{eq:twosided} with $I_t(o,o)=o$, the sequence on the right is bounded, 
 \begin{lemma}\label{lem:M}
 For all $u,v,w\in Y$,
 \begin{equation}\label{eq:M}
-M(u,u)=u,\qquad\rho\bigl(M(u,v),M(w,v)\bigr)=\tfrac12\rho(u,w),\qquad\rho\bigl(M(u,v),M(u,w)\bigr)=\tfrac12\rho(v,w).
+M(u,u)=u,\quad\rho\bigl(M(u,v),M(w,v)\bigr)=\tfrac12\rho(u,w),\quad\rho\bigl(M(u,v),M(u,w)\bigr)=\tfrac12\rho(v,w).
 \end{equation}
 For fixed $u$ the map $v\mapsto M(u,v)$ is a bijection of $Y$, and so is $u\mapsto M(u,v)$ for fixed $v$. In particular $M(u,v)$ is a midpoint of $u$ and $v$, and $M$ is continuous.
 \end{lemma}

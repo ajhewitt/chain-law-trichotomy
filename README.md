@@ -6,7 +6,8 @@ This repository holds the paper and the script that accompanies it:
 
 - `chain_law_trichotomy.tex`: the LaTeX source, a single file in the class `amsart` with no external figures;
 - `chain_law_trichotomy.pdf`: the compiled paper;
-- `anc/`: the ancillary script of the section *Computer check* and its recorded runs; `anc/README.txt` says what the script checks, maps the statements of the paper to it, and gives the commands.
+- `anc/`: the ancillary script of the section *Computer check* and its recorded runs; `anc/README.txt` says what the script checks, maps the statements of the paper to it, and gives the commands;
+- `sn/`: the same paper in the Springer Nature journal template, generated from the source by `sn/make_sn.py`; `sn/README.md` explains how.
 
 On an orthocomplemented projective plane, a grade gives each point x and each element P a number g(x, P) in [0, 1] that vanishes exactly when x is orthogonal to P and obeys the chain law g(x, Q) = g(x, P) g(x_P, Q) for Q ≤ P, where x_P is the Sasaki projection. No sum rule, symmetry or strict certainty is assumed. The paper shows that exactly one of three cases holds throughout the plane. In the case M the grade obeys the maximum on orthogonal joins. In the case A a unique positive power of the grade is a transition probability, and the plane is a subplane of the real, complex, quaternionic or octonionic projective plane, with that power equal to the standard weight. In the case V, from every point and along every line through it, there are orthogonal pairs of points on which both readings are arbitrarily small. One number, read from one point along one line, decides the case, and the sum rule holds exactly when that number is 1/2. The trichotomy extends to complete irreducible atomistic orthomodular lattices with the covering property of rank at least three, and to tables of grades with single exclusions. Classical structure does not exclude the case V: a plane that is not Moufang carries a symmetric strict grade with the chain law and contains every classical plane with every power of its standard weight.
 
@@ -35,6 +36,8 @@ This is version 1.0. [`CHANGES.md`](CHANGES.md) lists the changes from the worki
 ## Licence
 
 The paper and the script are licensed under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0); see [`LICENSE.md`](LICENSE.md).
+
+The class file `sn/sn-jnl.cls` is Springer Nature's and is distributed under the LaTeX Project Public License 1.3c; it is not covered by this licence.
 
 ## Contact
 
