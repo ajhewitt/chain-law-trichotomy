@@ -26,12 +26,12 @@
 \DeclareMathOperator{\tr}{tr}
 \hyphenation{an-iso-trop-ic ortho-geo-metry}
 
-\title[Grades with the chain law]{Grades with the chain law on\\ orthocomplemented projective planes}
+\title[A trichotomy for the chain law]{A trichotomy for the chain law on\\ orthocomplemented projective planes}
 \author{Alastair Hewitt}
 \address{ant\'E -- Institute for Research in Anticipatory Systems, Boston, MA, USA}
 \email{hewitt@ante.institute}
 \thanks{ORCID: \href{https://orcid.org/0009-0005-0373-993X}{0009-0005-0373-993X}}
-\date{20 December 2026}
+\date{21 December 2026}
 \subjclass[2020]{Primary 51A35; Secondary 51A10, 51F99, 81P10, 06C15}
 \keywords{orthocomplemented projective plane, chain law, transition probability, sum rule, Ptolemy inequality, Moufang plane}
 
@@ -51,7 +51,10 @@ A transition probability on an orthocomplemented projective plane $L$ assigns to
 (T3). In \cite{He2} we showed that such a plane carries a transition probability if and only if it is isomorphic to a subplane of $\R P^2$, $\C P^2$, $\HH P^2$ or $\Oc P^2$ closed under joins, meets and orthocomplementation, and that the transition probability is then the standard one; the companion paper \cite{He1} treats anisotropic Hermitian spaces of dimension at least three. The chain law is the rule for two ideal measurements made one after the other \cite{Lu}, \cite[(7.10)]{GPR}; the sum rule reads the grade of a proposition and of its complement as adding to one. This paper asks what the chain law does without the sum rule.
 
 Without the sum rule one cannot expect a single class of planes. If $p$ is a transition probability, every power $p^\gamma$ with $\gamma>0$ satisfies T1 and T3. The support grade, equal to $1$ on every pair that is not orthogonal, satisfies the chain law and obeys the maximum in place of the sum. On the rational plane of a positive definite form, a twist by a $3$-adic absolute value gives a grade with strict certainty and the chain law that is not a power of a transition probability \cite[Example~4.9]{He1}. We keep only the zero rule and the chain law,
-\[\text{(Z)}\quad g(x,P)=0\iff x\le P^\perp,\qquad\text{(C)}\quad g(x,Q)=g(x,P)\,g(x_P,Q)\quad(Q\le P,\ x\not\le P^\perp),\]
+\begin{gather*}
+\text{(Z)}\quad g(x,P)=0\iff x\le P^\perp,\\
+\text{(C)}\quad g(x,Q)=g(x,P)\,g(x_P,Q)\quad(Q\le P,\ x\not\le P^\perp),
+\end{gather*}
 and call a map $g$ with these properties a grade. Neither symmetry nor strict certainty is assumed.
 
 The main result is that these three examples are typical of all grades, and that a single row of the grade decides between them. For a point $a$ on a line $l$, every point $y$ of $l$ has a unique point $y'$ of $l$ orthogonal to it, and we put
@@ -374,7 +377,7 @@ By \eqref{eq:twosided} with $I_t(o,o)=o$, the sequence on the right is bounded, 
 \begin{lemma}\label{lem:M}
 For all $u,v,w\in Y$,
 \begin{equation}\label{eq:M}
-M(u,u)=u,\qquad\rho\bigl(M(u,v),M(w,v)\bigr)=\tfrac12\rho(u,w),\qquad\rho\bigl(M(u,v),M(u,w)\bigr)=\tfrac12\rho(v,w).
+M(u,u)=u,\quad\rho\bigl(M(u,v),M(w,v)\bigr)=\tfrac12\rho(u,w),\quad\rho\bigl(M(u,v),M(u,w)\bigr)=\tfrac12\rho(v,w).
 \end{equation}
 For fixed $u$ the map $v\mapsto M(u,v)$ is a bijection of $Y$, and so is $u\mapsto M(u,v)$ for fixed $v$. In particular $M(u,v)$ is a midpoint of $u$ and $v$, and $M$ is continuous.
 \end{lemma}
@@ -710,9 +713,9 @@ so $h(a,l)=0$, and Theorem~\ref{thm:main} puts $g$ in case (V), on a plane that 
 
 \emph{Transition probabilities.} With the sum rule, the chain law determines which anisotropic Hermitian spaces of dimension at least three \cite{He1} and which orthocomplemented projective planes \cite{He2} carry a transition probability, and what it is. Theorem~\ref{thm:main} reduces to the latter in case (A), but Proposition~\ref{prop:moufang} obtains the Moufang property from a finite chain constant alone, before symmetry or the sum rule is available.
 
-\emph{Absolute values on coordinates.} Valuations of planar ternary rings, and their relation to topological projective planes, were studied by Kalhoff \cite{Kh88}, \cite{Kh95}. In the archimedean case Scheel obtains $\R$, $\C$, $\HH$ and $\Oc$ from uniform absolute values on complete coordinatizing structures under further algebraic hypotheses \cite[Chapter~5]{Sch}. The present results use neither coordinates nor completeness. In their place they use a polarity and the chain law, which makes the kernels $q_b$ similar under all projectivities (Lemma~\ref{lem:charts}).
+\emph{Absolute values on coordinates.} Valuations of planar ternary rings, and their relation to topological projective planes, were studied by Kalhoff \cite{Kh88}, \cite{Kh95}. In the archimedean case Scheel obtains $\R$, $\C$, $\HH$ and $\Oc$ from uniform absolute values on complete coordinatizing structures under further hypotheses, for instance $\nm{1+1}=2$ together with commutative addition and a condition on $-1$, or the parallelogram law \cite[Chapter~5]{Sch}. The present results use neither coordinates nor completeness. In their place they use a polarity and the chain law, which makes the kernels $q_b$ similar under all projectivities (Lemma~\ref{lem:charts}).
 
-\emph{Homogeneity.} Among compact connected projective planes, the classical ones are characterized by the homogeneity of their automorphism groups \cite{SBGHLS}; Wang's classification of two-point homogeneous spaces gives the same four planes from isometry groups \cite{Wa}, and Niestegge reads it as a homogeneity property of the transition probability \cite{Ni26}. Here no topology and no group is assumed, and the symmetry of the grade is a conclusion.
+\emph{Homogeneity.} A compact connected projective plane whose automorphism group is transitive on points is classical \cite[Section~63]{SBGHLS}. Wang's classification of the compact two-point homogeneous spaces with a convex metric contains the same four planes \cite{Wa}, and Niestegge reads it as a homogeneity property of the transition probability on the atoms of the simple Euclidean Jordan algebras \cite{Ni26}. Here no topology and no group is assumed, and the symmetry of the grade is a conclusion.
 
 \emph{Metric tools.} The exponent of Lemma~\ref{lem:power} comes from an argument close to Artin's for generalized absolute values \cite{Ar}. The kernel $q_a$ is the inversion of $q_b$ at $a$ \eqref{eq:inversion}, and inversions of a metric are metrics exactly when the Ptolemy inequality holds \cite{BFW}. The uniqueness of midpoints rests on \cite[Theorem~4.2]{FLS}, and the inner product on Schoenberg's criterion \cite{Sc}.
 
@@ -720,7 +723,7 @@ so $h(a,l)=0$, and Theorem~\ref{thm:main} puts $g$ in case (V), on a plane that 
 
 \section{Computer check}\label{sec:checks}
 
-The script \texttt{sharpness\_check.py}, which needs only the Python standard library, runs the construction of Section~\ref{sec:sharp} on finite initial data in exact rational arithmetic. The initial data consist of one or two fragments of original planes, each a point with two orthogonal pairs on its polar line whose internal costs equal $1/9$ or $1/27$, below the initial bound $d=1$, together with one isolated vertex. Each run performs three or four rounds with $d=1,\frac13,\frac19,\frac1{27}$, inserting the eligible pairs in random order; in the later rounds of the runs with two fragments it inserts only an initial segment of them, with the pairs deferred earlier placed at the front. During each insertion it checks \eqref{eq:rz}, the lower bound $d/3$ on the values \eqref{eq:Az}, the agreement of repeated prescriptions \eqref{eq:Dz} and the bound \eqref{eq:round}; after each round it lists all pairs and all walks again and checks the conventions of a cost pair, the absence of four-cycles, the lower bound on external values, the walk identity \eqref{eq:walk} and that the initial values are unchanged. Eight runs make $2{,}244$ insertions and check \eqref{eq:walk} on $571{,}966$ walks. Of the prescriptions \eqref{eq:Dz} at old vertices, $852$ have $x=j$ and $10{,}586$ have $x$ inserted earlier in the same round; $19{,}175$ values are prescribed twice and agree, and $480$ pairs that were not eligible in one round are filled in a later one. The script checks finite instances only; the infinite construction rests on the proof.
+The script \texttt{sharpness\_check.py}, which needs only the Python standard library, checks Section~\ref{sec:sharp} in exact rational arithmetic. On random walks of the planes of the standard form over $\Q$, $\Q(i)$ and the rational quaternions, it checks the sum rule on lines, the Sasaki projection and the chain law as they are used for the original planes, which give \eqref{eq:walk} in the multiplicative form $p(x,y)=p(x,j^\perp)\,p(y,i^\perp)$; it checks that $\Omega$ has no four-cycle and that $D=2$ and $A=1$ satisfy \eqref{eq:walk}. It then runs the construction on finite initial data: one or two fragments of original planes, each a point with two orthogonal pairs on its polar line whose internal costs equal $1/9$ or $1/27$, below the initial bound $d=1$, together with one isolated vertex. Each run performs three or four rounds with $d=1,\frac13,\frac19,\frac1{27}$, inserting the eligible pairs in random order, with the pairs that were not eligible in an earlier round at the front; in the later rounds of some runs it inserts only an initial segment of them. During each insertion it checks \eqref{eq:rz}, the lower bound $d/3$ on the values \eqref{eq:Az} and \eqref{eq:Dz}, the agreement of repeated prescriptions \eqref{eq:Dz} and the bound \eqref{eq:round}; after each round it lists all pairs and all walks again and checks the conventions of a cost pair, the absence of four-cycles, the lower bound on external values, the walk identity \eqref{eq:walk} and that the initial values are unchanged. Eight runs make $4{,}172$ insertions and check \eqref{eq:walk} on $2{,}831{,}682$ walks. Of the prescriptions \eqref{eq:Dz} at old vertices, $2{,}890$ have $x=j$ and $64{,}415$ have $x$ inserted earlier in the same round; $79{,}202$ values are prescribed twice and agree, and $700$ pairs that were not eligible in one round are filled in a later one. With the option \texttt{-{}-mutate} the script also runs altered versions of these claims, and each alteration is detected. The script checks finite instances only; the infinite construction rests on the proof.
 
 \section*{Statements and Declarations}
 
@@ -730,7 +733,7 @@ The script \texttt{sharpness\_check.py}, which needs only the Python standard li
 
 \paragraph{Data availability} Data sharing is not applicable to this article, as no datasets were generated or analysed.
 
-\paragraph{Code availability} The script of Section~\ref{sec:checks} accompanies this paper as an ancillary file.
+\paragraph{Code availability} The script of Section~\ref{sec:checks} accompanies this paper as an ancillary file and is in the folder \texttt{anc} of \url{https://github.com/ajhewitt/chain-law-trichotomy}.
 
 \paragraph{Use of AI tools} The author used Claude Opus 5.5 (Anthropic) throughout this work: to explore definitions, to draft and check proofs, to write and run the script of Section~\ref{sec:checks}, to search the literature, and to edit the text. The author checked the mathematics and takes full responsibility for the content.
 
@@ -752,9 +755,9 @@ The script \texttt{sharpness\_check.py}, which needs only the Python standard li
 
 \bibitem[Ha]{Ha} M.~Hall, \emph{Projective planes}, Trans. Amer. Math. Soc. \textbf{54} (1943), 229--277. \href{https://doi.org/10.1090/S0002-9947-1943-0008892-4}{doi:10.1090/S0002-9947-1943-0008892-4}.
 
-\bibitem[He1]{He1} A.~Hewitt, \emph{Transition probabilities with the chain law fix the scalars of a Hermitian space}, preprint (2026). \href{https://doi.org/10.5281/zenodo.25033266}{doi:10.5281/\allowbreak zenodo.25033266}; \url{https://github.com/ajhewitt/chain-law-hermitian}.
+\bibitem[He1]{He1} A.~Hewitt, \emph{Transition probabilities with the chain law fix the scalars of a Hermitian space}, preprint (2026), version~2.2, \href{https://doi.org/10.5281/zenodo.25502796}{doi:10.5281/\allowbreak zenodo.25502796}; all versions, \href{https://doi.org/10.5281/zenodo.25033266}{doi:10.5281/\allowbreak zenodo.25033266}; \url{https://github.com/ajhewitt/chain-law-hermitian}.
 
-\bibitem[He2]{He2} A.~Hewitt, \emph{Transition probabilities on orthocomplemented projective planes}, preprint (2026). \href{https://doi.org/10.5281/zenodo.25033319}{doi:10.5281/\allowbreak zenodo.25033319}; \url{https://github.com/ajhewitt/chain-law-planes}.
+\bibitem[He2]{He2} A.~Hewitt, \emph{Transition probabilities on orthocomplemented projective planes}, preprint (2026), version~2.2, \href{https://doi.org/10.5281/zenodo.25395097}{doi:10.5281/\allowbreak zenodo.25395097}; all versions, \href{https://doi.org/10.5281/zenodo.25033319}{doi:10.5281/\allowbreak zenodo.25033319}; \url{https://github.com/ajhewitt/chain-law-planes}.
 
 \bibitem[HP]{HP} D.~R.~Hughes and F.~C.~Piper, \emph{Projective Planes}, Graduate Texts in Mathematics~6, Springer, New York, 1973.
 

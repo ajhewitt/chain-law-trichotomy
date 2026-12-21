@@ -1,0 +1,60 @@
+Run: 2026-12-21 06:37 UTC, Python 3.13.18 (standard library only)
+
+$ python3 -I -B sharpness_check.py
+--- A: the cost pairs of the original planes (walks x ~ i ~ j ~ y, x != j, i != y)
+PASS A Q: A1 to A4 hold on 150 random walks
+PASS A Q(i): A1 to A4 hold on 150 random walks
+PASS A rational quaternions: A1 to A4 hold on 150 random walks
+--- B: the graph Omega of Table 1
+PASS B1 21 vertices, bipartite, any two lists of Table 1 share at most one vertex, no four-cycle
+PASS B2 D = 2 and A = 1 form a cost pair with the walk identity (12) on all 292 walks
+--- C: rounds of Lemma 11.5 from the insertions of Lemma 11.4
+PASS C1 s = 1/9, t = 1/27; d = 1, 1/3, 1/9; no caps; seed 1: 93 insertions, 99 vertices, (12) on 10460 walks
+PASS C2 s = 1/27, t = 1/27; d = 1, 1/3, 1/9, 1/27; caps -, -, -, 200; seed 2: 285 insertions, 291 vertices, (12) on 50242 walks
+PASS C3 s = 1/9, t = 1/9; d = 1, 1/3, 1/9, 1/27; caps -, -, -, 200; seed 3: 301 insertions, 307 vertices, (12) on 53604 walks
+PASS C4 s = 1/27, t = 1/9; d = 1, 1/3, 1/9, 1/27; caps -, -, -, 120; seed 4: 213 insertions, 219 vertices, (12) on 37740 walks
+PASS C5 s = 1/9, t = 1/27; s = 1/27, t = 1/9; d = 1, 1/3, 1/9, 1/27; caps -, -, 120, 120; seed 5: 820 insertions, 831 vertices, (12) on 665494 walks
+PASS C6 s = 1/9, t = 1/9; s = 1/27, t = 1/27; d = 1, 1/3, 1/9, 1/27; caps -, -, 120, 120; seed 6: 820 insertions, 831 vertices, (12) on 671168 walks
+PASS C7 s = 1/9, t = 1/27; s = 1/9, t = 1/27; d = 1, 1/3, 1/9, 1/27; caps -, -, 100, 140; seed 7: 820 insertions, 831 vertices, (12) on 670948 walks
+PASS C8 s = 1/27, t = 1/9; s = 1/9, t = 1/9; d = 1, 1/3, 1/9, 1/27; caps -, -, 140, 100; seed 8: 820 insertions, 831 vertices, (12) on 672026 walks
+    totals over the 8 runs: 4172 insertions; (12) checked on 2831682 walks
+    prescriptions (15) at old vertices: 2890 with x = j, 64415 with x inserted earlier in the same round
+    values of D prescribed twice by (15), all agreeing: 79202
+    pairs filled in a round after one in which they were not eligible: 700
+13 checks, 0 failed
+(exit status 0)
+
+$ python3 -I -B sharpness_check.py --mutate
+--- A: the cost pairs of the original planes (walks x ~ i ~ j ~ y, x != j, i != y)
+PASS A Q: A1 to A4 hold on 150 random walks
+PASS A Q(i): A1 to A4 hold on 150 random walks
+PASS A rational quaternions: A1 to A4 hold on 150 random walks
+--- B: the graph Omega of Table 1
+PASS B1 21 vertices, bipartite, any two lists of Table 1 share at most one vertex, no four-cycle
+PASS B2 D = 2 and A = 1 form a cost pair with the walk identity (12) on all 292 walks
+--- C: rounds of Lemma 11.5 from the insertions of Lemma 11.4
+PASS C1 s = 1/9, t = 1/27; d = 1, 1/3, 1/9; no caps; seed 1: 93 insertions, 99 vertices, (12) on 10460 walks
+PASS C2 s = 1/27, t = 1/27; d = 1, 1/3, 1/9, 1/27; caps -, -, -, 200; seed 2: 285 insertions, 291 vertices, (12) on 50242 walks
+PASS C3 s = 1/9, t = 1/9; d = 1, 1/3, 1/9, 1/27; caps -, -, -, 200; seed 3: 301 insertions, 307 vertices, (12) on 53604 walks
+PASS C4 s = 1/27, t = 1/9; d = 1, 1/3, 1/9, 1/27; caps -, -, -, 120; seed 4: 213 insertions, 219 vertices, (12) on 37740 walks
+PASS C5 s = 1/9, t = 1/27; s = 1/27, t = 1/9; d = 1, 1/3, 1/9, 1/27; caps -, -, 120, 120; seed 5: 820 insertions, 831 vertices, (12) on 665494 walks
+PASS C6 s = 1/9, t = 1/9; s = 1/27, t = 1/27; d = 1, 1/3, 1/9, 1/27; caps -, -, 120, 120; seed 6: 820 insertions, 831 vertices, (12) on 671168 walks
+PASS C7 s = 1/9, t = 1/27; s = 1/9, t = 1/27; d = 1, 1/3, 1/9, 1/27; caps -, -, 100, 140; seed 7: 820 insertions, 831 vertices, (12) on 670948 walks
+PASS C8 s = 1/27, t = 1/9; s = 1/9, t = 1/9; d = 1, 1/3, 1/9, 1/27; caps -, -, 140, 100; seed 8: 820 insertions, 831 vertices, (12) on 672026 walks
+    totals over the 8 runs: 4172 insertions; (12) checked on 2831682 walks
+    prescriptions (15) at old vertices: 2890 with x = j, 64415 with x inserted earlier in the same round
+    values of D prescribed twice by (15), all agreeing: 79202
+    pairs filled in a round after one in which they were not eligible: 700
+--- mutations
+detected A-mut: p(y, i) in place of p(y, i^perp) breaks A4
+detected B-mut: b1 added to the list of n12 gives a four-cycle
+detected C-mut r=d: r_z = d in place of d/3 [(13) fails at x = 6, j = 1]
+detected C-mut ineligible: a pair that is not eligible inserted at d = 1/3 [(13) fails at x = 3, j = 1]
+detected C-mut shift: 1/81 added to the values (15) [(15) prescriptions 136/81 and 137/81 disagree]
+detected C-mut initial: A(u1, u2) = s in place of t in a fragment [walk identity fails on 3 ~ 0 ~ 1 ~ 2]
+detected C-mut common: an insertion for the pair u1, u2, which has the common neighbour c [(13) fails at x = 0, j = 3]
+detected C-mut low: one value D(z, y) = d/6 at an old vertex [(16) fails at y = 11]
+detected C-mut fourcycle: a second common neighbour for a pair after the round with d = 1 [four-cycle: 0 and 5 have two common neighbours]
+13 checks, 0 failed
+9 mutated checks, 0 missed
+(exit status 0)
