@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Grades with the chain law on orthocomplemented projective planes"
+title: "A trichotomy for the chain law on orthocomplemented projective planes"
 license: CC-BY-4.0
 repository-code: "https://github.com/ajhewitt/chain-law-trichotomy"
 authors:
@@ -19,7 +19,7 @@ keywords:
   - Ptolemy metric
 preferred-citation:
   type: article
-  title: "Grades with the chain law on orthocomplemented projective planes"
+  title: "A trichotomy for the chain law on orthocomplemented projective planes"
   status: preprint
   year: 2026
   authors:
