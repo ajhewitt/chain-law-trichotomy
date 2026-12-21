@@ -1,0 +1,41 @@
+{
+  "title": "A trichotomy for the chain law on orthocomplemented projective planes",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Hewitt, Alastair",
+      "affiliation": "antÉ – Institute for Research in Anticipatory Systems",
+      "orcid": "0009-0005-0373-993X"
+    }
+  ],
+  "description": "<p>On an orthocomplemented projective plane, a grade assigns to each point x and each element P a number g(x,P) ∈ [0,1] that vanishes exactly when x is orthogonal to P and obeys the chain law g(x,Q) = g(x,P) g(x_P,Q) for Q ≤ P, where x_P is the Sasaki projection. No sum rule, symmetry or strict certainty is assumed. We show that exactly one of three cases holds throughout the plane: the grade obeys the maximum on orthogonal joins; a unique positive power of the grade is a transition probability, so that the grade is symmetric, certainty is strict, and the plane is a subplane of the real, complex, quaternionic or octonionic projective plane with the power equal to the standard weight; or, from every point and along every line through it, there are orthogonal pairs of points on the line on which both readings are arbitrarily small. A single number computed from the readings of one point along one line through it decides which case holds, and the sum rule is equivalent to this number being 1/2. The trichotomy holds in every complete irreducible atomistic orthomodular lattice with the covering property of rank at least three, and for tables of grades on a set that satisfy a condition of single exclusion. The third case cannot be excluded by classical structure: a plane that is not Moufang carries a symmetric strict grade with the chain law and contains every classical plane with every power of its standard weight. Up to the classification of the planes that carry a transition probability, the proofs use no coordinates. The chain law makes projectivities conformal for a kernel on each line, and the readings from one point bound the growth of chains, which gives each punctured line a Ptolemy metric whose completion is a real Hilbert space.</p>",
+  "notes": "<p>Read the paper (PDF): <a href=\"https://github.com/ajhewitt/chain-law-trichotomy/blob/v1.0/chain_law_trichotomy.pdf\">chain_law_trichotomy.pdf</a></p><p>The record holds the LaTeX source, the compiled PDF, and the folder anc with the script that checks identities used in the proofs and the steps of the construction of Section 11 on finite data, with its recorded runs. Version 1.0, December 2026; CHANGES.md lists the changes from the working draft. Companion papers: <i>Transition probabilities with the chain law fix the scalars of a Hermitian space</i>, <a href=\"https://doi.org/10.5281/zenodo.25033266\">doi:10.5281/zenodo.25033266</a>, and <i>Transition probabilities on orthocomplemented projective planes</i>, <a href=\"https://doi.org/10.5281/zenodo.25033319\">doi:10.5281/zenodo.25033319</a>.</p>",
+  "keywords": [
+    "transition probability",
+    "chain law",
+    "orthocomplemented projective plane",
+    "Sasaki projection",
+    "Moufang plane",
+    "orthomodular lattice",
+    "Ptolemy metric"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25033266",
+      "relation": "cites",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25033319",
+      "relation": "cites",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}
