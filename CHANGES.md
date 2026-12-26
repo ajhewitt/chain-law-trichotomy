@@ -9,6 +9,7 @@ The definitions, the statements, their numbers and the proofs are those of versi
 - Sections 1 and 12 state the link with Möbius geometry: each line is a Ptolemy space, and projectivities between lines are Möbius maps. The work of Buyalo and Schroeder and of Foertsch and Schroeder is cited.
 - Section 12, *Homogeneity*: Vetterlein's theorem on sets with an orthogonality relation of rank at least four is cited.
 - The subject classification 51B10 is added.
+- Section 1 says that the lattices of Theorem 2 are complete, as the theorem and the abstract do.
 
 ## Version 1.0 (December 2026)
 
